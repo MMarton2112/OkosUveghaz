@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OkosUveghaz.Konzol/OkosUveghaz.Konzol.csproj" />
+  <Project Path="OkosUveghaz.Motor/OkosUveghaz.Motor.csproj" />
+</Solution>
