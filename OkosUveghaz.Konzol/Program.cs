@@ -10,6 +10,7 @@ namespace OkosUveghaz.Konzol
     {
         static void Main(string[] args)
         {
+
         }
     }
 }
