@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="OkosUveghaz.Konzol/OkosUveghaz.Konzol.csproj" />
-  <Project Path="OkosUveghaz.Motor/OkosUveghaz.Motor.csproj" />
+  <Project Path="OkosUveghaz.Konzol/OkosUveghaz.Konzol.csproj" Id="94df06bf-ba32-462a-9500-d25c60b181bc" />
+  <Project Path="OkosUveghaz.Motor/OkosUveghaz.Motor.csproj" Id="e2b72403-20f8-48ef-8bab-cec8ddafd03f" />
 </Solution>
