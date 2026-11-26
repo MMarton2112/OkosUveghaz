@@ -51,8 +51,10 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="AdatbazisKezelo.cs" />
+    <Compile Include="JSONKezelo.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RiasztasNaplozo.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
