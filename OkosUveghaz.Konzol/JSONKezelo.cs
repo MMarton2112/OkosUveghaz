@@ -11,7 +11,7 @@ using OkosUveghaz.Motor;
 
 namespace OkosUveghaz.Konzol
 {
-    public class JSONKezelo
+    public class JsonKezelo
     {
         // A mérési lista mentése behúzott, olvasható JSON fájlba.
         public string ExportalasJsonbe(List<MeresiAdat> adatok, string fajlnev = "uveghaz_adatok.json")
