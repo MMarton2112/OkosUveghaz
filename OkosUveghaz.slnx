@@ -1,4 +1,12 @@
 <Solution>
-  <Project Path="OkosUveghaz.Konzol/OkosUveghaz.Konzol.csproj" Id="94df06bf-ba32-462a-9500-d25c60b181bc" />
-  <Project Path="OkosUveghaz.Motor/OkosUveghaz.Motor.csproj" Id="e2b72403-20f8-48ef-8bab-cec8ddafd03f" />
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="OkosUveghaz.Konzol/OkosUveghaz.Konzol.csproj" Id="94df06bf-ba32-462a-9500-d25c60b181bc">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="OkosUveghaz.Motor/OkosUveghaz.Motor.csproj" Id="e2b72403-20f8-48ef-8bab-cec8ddafd03f">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
 </Solution>
